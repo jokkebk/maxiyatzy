@@ -91,9 +91,10 @@ with an expected score of 496.633.
 
 ```sh
 make -j5
-zstd -d -k artifacts/maxiyatzy-values-v1.mytz.zst -o /tmp/values.mytz
-./build/maxiyatzy-verify /tmp/values.mytz bellman 100000
-./build/maxiyatzy-verify /tmp/values.mytz mc 200000 10
+./build/maxiyatzy-verify maxiyatzy-values.mytz bellman 100000
+./build/maxiyatzy-verify maxiyatzy-values.mytz mc 200000 10
 ```
+
+See the [README](../README.md#get-the-solved-table) for getting the table.
 
 Both modes first validate the embedded FNV-1a payload checksum.

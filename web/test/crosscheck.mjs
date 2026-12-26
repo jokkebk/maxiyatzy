@@ -9,7 +9,7 @@
 //   node web/test/crosscheck.mjs [states] [rolls-per-state]
 //
 // Requires the decompressed value table and the built C++ helper:
-//   zstd -d -k artifacts/maxiyatzy-values-v1.mytz.zst -o maxiyatzy-values.mytz
+//   see "Get the solved table" in README.md
 //   make build/maxiyatzy-crosscheck
 // Override their locations with MYTZ_TABLE and CROSSCHECK_BIN if needed.
 //
@@ -35,7 +35,7 @@ const binPath = process.env.CROSSCHECK_BIN || path.join(repoRoot, 'build', 'maxi
 
 if (!existsSync(tablePath)) {
   console.error(`SKIP: value table not found at ${tablePath}\n` +
-    '  zstd -d -k artifacts/maxiyatzy-values-v1.mytz.zst -o maxiyatzy-values.mytz');
+    '  see "Get the solved table" in README.md');
   process.exit(2);
 }
 if (!existsSync(binPath)) {

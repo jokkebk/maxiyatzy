@@ -30,10 +30,11 @@ to the system share sheet, or copies it to the clipboard where
 
 ## Deployment
 
-Copy these files plus the **decompressed** value table to any static host:
+Copy these files plus the **decompressed** value table (see
+[Get the solved table](../README.md#get-the-solved-table)) to any static host:
 
 ```sh
-zstd -d -k artifacts/maxiyatzy-values-v1.mytz.zst -o web/maxiyatzy-values.mytz
+cp maxiyatzy-values.mytz web/
 # upload web/* to a directory on the server
 ```
 
@@ -69,7 +70,6 @@ few hundred sampled states through both engines and diffs the pre-roll value
 plus the keep and category rankings and EVs:
 
 ```sh
-zstd -d -k artifacts/maxiyatzy-values-v1.mytz.zst -o maxiyatzy-values.mytz
 make build/maxiyatzy-crosscheck
 node web/test/crosscheck.mjs            # or: npm --prefix web run crosscheck
 ```

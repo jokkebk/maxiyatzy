@@ -149,8 +149,8 @@ int main(int argc, char** argv) {
     try {
         table.emplace(table_path);
     } catch (const std::exception& e) {
-        std::fprintf(stderr, "%s\nDecompress the solved table first, e.g.:\n"
-                     "  zstd -d -k artifacts/maxiyatzy-values-v1.mytz.zst -o maxiyatzy-values.mytz\n",
+        std::fprintf(stderr, "%s\nThe solved table is needed first:\n"
+                     "  see \"Get the solved table\" in README.md\n",
                      e.what());
         return 1;
     }

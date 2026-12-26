@@ -4,6 +4,10 @@ An exact expected-score solver for the Finnish Tactic Maxi-Yatzy rules, using
 six dice, twenty score categories, at most three rolls per turn, a 75-point
 upper-section threshold, and a 50-point bonus.
 
+**Perfect play averages 383.305 points.** Solving the game takes about two
+minutes on an Apple M3 Pro. The story behind it is in the blog post
+[Solving Maxi Yatzy in 113 Seconds](https://codeandlife.com/2026/12/26/solving-maxi-yatzy-in-113-seconds/).
+
 The project currently contains the verified scoring model, unordered dice and
 keeper enumeration, upper-state analysis, parallel backward solver, compact
 lookup writer and verifier, and a solver-kernel benchmark. The first complete
@@ -89,12 +93,22 @@ ctest --test-dir build --output-on-failure
 ./build/maxiyatzy-bench 200000
 ```
 
-## Solve
+## Get the solved table
+
+Either download it from the
+[releases](https://github.com/jokkebk/maxiyatzy/releases) (94 MiB, unpacks to
+141 MiB):
+
+```sh
+curl -LO https://github.com/jokkebk/maxiyatzy/releases/download/v1.0.0/maxiyatzy-values-v1.mytz.zst
+zstd -d maxiyatzy-values-v1.mytz.zst -o maxiyatzy-values.mytz
+```
+
+or solve the game yourself:
 
 ```sh
 ./build/maxiyatzy-solve --threads 5 --output maxiyatzy-values.mytz
 ./build/maxiyatzy-inspect maxiyatzy-values.mytz
-zstd -3 --rm maxiyatzy-values.mytz
 ```
 
 The binary format is documented in
