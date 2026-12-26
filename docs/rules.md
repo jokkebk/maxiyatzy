@@ -3,6 +3,10 @@
 This document fixes the exact solitaire rules whose optimal expected-score
 policy the lookup table represents.
 
+They follow the rules the publisher, Nelostuote (now Tactic), had on its web
+site. The original page is gone, but there is a copy in the
+[Internet Archive](https://web.archive.org/web/20071022222745/http://www.nelostuote.fi/suomi/maxiyatzysaan.html) (in Finnish).
+
 ## Turn structure
 
 - The scorecard has twenty categories and the game has twenty turns.

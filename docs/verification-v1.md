@@ -80,7 +80,7 @@ solver written to check this gave 248.439989 with the stated rules and
 
 Note on variants: the Swedish/Danish Tactic Maxi Yatzy uses an 84-point
 threshold with a 100-point bonus and allows saving unused rerolls. This
-project follows the Finnish Tactic rules (`saannot.pdf`): 75-point threshold,
+project follows the Finnish Tactic rules ([`rules.md`](rules.md)): 75-point threshold,
 50-point bonus, no saved rerolls. Results from other implementations (e.g.
 Board Game Arena) are therefore not comparable. The 84-point variant with saved
 rerolls was solved in December 2026 by
