@@ -68,15 +68,24 @@ games out of ten.
 No previously published exact optimal expected value for Maxi Yatzy was
 found (searched July 2026: academic theses, arXiv, GitHub, and
 Scandinavian-language sources). For calibration, the solved smaller games
-are: Scandinavian 5-dice free-choice Yatzy 248.63 (two independent KTH
-computations: Larsson & Sjöberg 2012, Sederblad & Törnebohm 2013) and
-American Yahtzee 254.59 (Verhoeff 1999 and others).
+are: Scandinavian 5-dice free-choice Yatzy 248.44 and American Yahtzee 254.59
+(Verhoeff 1999 and others).
+
+The Yatzy value usually cited is 248.63, from Larsson & Sjöberg (KTH 2012) and
+repeated by Sederblad & Törnebohm (KTH 2013). As documented by
+[yatzy-solver](https://github.com/precisit/yatzy-solver), it comes from a bug
+in the 2012 code, which also scores a single pair in Two Pairs. A separate
+solver written to check this gave 248.439989 with the stated rules and
+248.632854 with that bug.
 
 Note on variants: the Swedish/Danish Tactic Maxi Yatzy uses an 84-point
 threshold with a 100-point bonus and allows saving unused rerolls. This
 project follows the Finnish Tactic rules (`saannot.pdf`): 75-point threshold,
 50-point bonus, no saved rerolls. Results from other implementations (e.g.
-Board Game Arena) are therefore not comparable.
+Board Game Arena) are therefore not comparable. The 84-point variant with saved
+rerolls was solved in December 2026 by
+[andeplane](https://github.com/andeplane/andeplane.github.io/blob/main/demos/yahtzee/ALGORITHM.md),
+with an expected score of 496.633.
 
 ## Running the verifier
 
