@@ -101,3 +101,7 @@ The binary format is documented in
 [`docs/file-format.md`](docs/file-format.md). Calculation uses `double`; the
 portable table stores canonical values as XOR-delta `float32` and is designed
 to be straightforward to decode from Node.js.
+
+## License
+
+[MIT](LICENSE), for both the code and the solved value table.
